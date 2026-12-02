@@ -48,7 +48,7 @@ private struct WindowLongPressView: UIViewRepresentable {
                     .compactMap({ $0 as? UIWindowScene }).flatMap({ $0.windows })
                 if !sceneWindows.isEmpty { return sceneWindows }
                 // Fallback for edge cases
-                return UIApplication.shared.windows
+                return UIApplication.shared.windows.first { $0.isKeyWindow }
             }()
             let win = hostView.window
                 ?? allWindows.first(where: { $0.isKeyWindow })
