@@ -48,7 +48,7 @@ struct LicenseActivationView: View {
                                         Text("30 Days").tag("30d" as String?)
                                         Text("Lifetime").tag("lifetime" as String?)
                                     }
-                                    .pickerStyle(MenuPicker())
+                                    .pickerStyle(.menu)
                                     .foregroundStyle(.white)
                                     .frame(width: 180)
                                 }
@@ -68,7 +68,7 @@ struct LicenseActivationView: View {
                                         Text("5 Devices").tag(5 as Int?)
                                         Text("10 Devices").tag(10 as Int?)
                                     }
-                                    .pickerStyle(MenuPicker())
+                                    .pickerStyle(.menu)
                                     .foregroundStyle(.white)
                                     .frame(width: 180)
                                 }
